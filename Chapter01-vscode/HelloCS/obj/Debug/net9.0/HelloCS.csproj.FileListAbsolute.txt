@@ -1,0 +1,14 @@
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\bin\Debug\net9.0\HelloCS.exe
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\bin\Debug\net9.0\HelloCS.deps.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\bin\Debug\net9.0\HelloCS.runtimeconfig.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\bin\Debug\net9.0\HelloCS.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\bin\Debug\net9.0\HelloCS.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\HelloCS.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\HelloCS.AssemblyInfoInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\HelloCS.AssemblyInfo.cs
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\HelloCS.csproj.CoreCompileInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\HelloCS.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\refint\HelloCS.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\HelloCS.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\HelloCS.genruntimeconfig.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\HelloCS\obj\Debug\net9.0\ref\HelloCS.dll

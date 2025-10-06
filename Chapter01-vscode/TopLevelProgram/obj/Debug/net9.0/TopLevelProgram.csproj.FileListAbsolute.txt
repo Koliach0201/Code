@@ -1,0 +1,14 @@
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\bin\Debug\net9.0\TopLevelProgram.exe
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\bin\Debug\net9.0\TopLevelProgram.deps.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\bin\Debug\net9.0\TopLevelProgram.runtimeconfig.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\bin\Debug\net9.0\TopLevelProgram.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\bin\Debug\net9.0\TopLevelProgram.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\TopLevelProgram.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\TopLevelProgram.AssemblyInfoInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\TopLevelProgram.AssemblyInfo.cs
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\TopLevelProgram.csproj.CoreCompileInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\TopLevelProgram.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\refint\TopLevelProgram.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\TopLevelProgram.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\TopLevelProgram.genruntimeconfig.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter01-vscode\TopLevelProgram\obj\Debug\net9.0\ref\TopLevelProgram.dll
