@@ -12,3 +12,4 @@ D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Vocabulary\obj\Debug\
 D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Vocabulary\obj\Debug\net9.0\Vocabulary.pdb
 D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Vocabulary\obj\Debug\net9.0\Vocabulary.genruntimeconfig.cache
 D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Vocabulary\obj\Debug\net9.0\ref\Vocabulary.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Vocabulary\obj\Debug\net9.0\Vocabulary.sourcelink.json

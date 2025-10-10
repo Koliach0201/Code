@@ -1,7 +1,7 @@
 ﻿// See https://aka.ms/new-console-template for more information
 Console.WriteLine("Hello, C#!");
 
-int z;
+//int z;
 
 //можно объявить метод Main следующим образом:
 /*class Program
