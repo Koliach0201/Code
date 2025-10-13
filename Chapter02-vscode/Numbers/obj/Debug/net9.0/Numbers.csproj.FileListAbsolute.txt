@@ -1,0 +1,15 @@
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\bin\Debug\net9.0\Numbers.exe
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\bin\Debug\net9.0\Numbers.deps.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\bin\Debug\net9.0\Numbers.runtimeconfig.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\bin\Debug\net9.0\Numbers.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\bin\Debug\net9.0\Numbers.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\Numbers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\Numbers.AssemblyInfoInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\Numbers.AssemblyInfo.cs
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\Numbers.csproj.CoreCompileInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\Numbers.sourcelink.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\Numbers.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\refint\Numbers.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\Numbers.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\Numbers.genruntimeconfig.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Numbers\obj\Debug\net9.0\ref\Numbers.dll
