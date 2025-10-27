@@ -1,0 +1,15 @@
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\bin\Debug\net9.0\BooleanOperators.exe
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\bin\Debug\net9.0\BooleanOperators.deps.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\bin\Debug\net9.0\BooleanOperators.runtimeconfig.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\bin\Debug\net9.0\BooleanOperators.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\bin\Debug\net9.0\BooleanOperators.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\BooleanOperators.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\BooleanOperators.AssemblyInfoInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\BooleanOperators.AssemblyInfo.cs
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\BooleanOperators.csproj.CoreCompileInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\BooleanOperators.sourcelink.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\BooleanOperators.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\refint\BooleanOperators.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\BooleanOperators.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\BooleanOperators.genruntimeconfig.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\BooleanOperators\obj\Debug\net9.0\ref\BooleanOperators.dll

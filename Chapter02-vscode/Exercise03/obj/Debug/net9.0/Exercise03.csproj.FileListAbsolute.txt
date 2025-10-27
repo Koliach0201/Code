@@ -1,0 +1,15 @@
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\bin\Debug\net9.0\Exercise03.exe
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\bin\Debug\net9.0\Exercise03.deps.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\bin\Debug\net9.0\Exercise03.runtimeconfig.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\bin\Debug\net9.0\Exercise03.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\bin\Debug\net9.0\Exercise03.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\Exercise03.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\Exercise03.AssemblyInfoInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\Exercise03.AssemblyInfo.cs
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\Exercise03.csproj.CoreCompileInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\Exercise03.sourcelink.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\Exercise03.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\refint\Exercise03.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\Exercise03.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\Exercise03.genruntimeconfig.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Exercise03\obj\Debug\net9.0\ref\Exercise03.dll

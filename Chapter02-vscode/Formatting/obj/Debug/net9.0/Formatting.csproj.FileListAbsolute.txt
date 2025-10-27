@@ -1,0 +1,15 @@
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\bin\Debug\net9.0\Formatting.exe
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\bin\Debug\net9.0\Formatting.deps.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\bin\Debug\net9.0\Formatting.runtimeconfig.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\bin\Debug\net9.0\Formatting.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\bin\Debug\net9.0\Formatting.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\Formatting.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\Formatting.AssemblyInfoInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\Formatting.AssemblyInfo.cs
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\Formatting.csproj.CoreCompileInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\Formatting.sourcelink.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\Formatting.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\refint\Formatting.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\Formatting.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\Formatting.genruntimeconfig.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Formatting\obj\Debug\net9.0\ref\Formatting.dll

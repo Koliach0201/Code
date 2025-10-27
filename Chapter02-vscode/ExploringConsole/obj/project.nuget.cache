@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "OPbDkwE5tlk=",
+  "success": true,
+  "projectFilePath": "D:\\Programming_Projects\\C#_.NET Core\\Code\\Chapter02-vscode\\ExploringConsole\\ExploringConsole.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ivano\\.nuget\\packages\\fsharp.core\\9.0.303\\fsharp.core.9.0.303.nupkg.sha512"
+  ],
+  "logs": []
+}

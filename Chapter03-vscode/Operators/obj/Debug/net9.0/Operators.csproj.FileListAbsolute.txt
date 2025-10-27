@@ -1,0 +1,15 @@
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\bin\Debug\net9.0\Operators.exe
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\bin\Debug\net9.0\Operators.deps.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\bin\Debug\net9.0\Operators.runtimeconfig.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\bin\Debug\net9.0\Operators.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\bin\Debug\net9.0\Operators.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\Operators.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\Operators.AssemblyInfoInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\Operators.AssemblyInfo.cs
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\Operators.csproj.CoreCompileInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\Operators.sourcelink.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\Operators.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\refint\Operators.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\Operators.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\Operators.genruntimeconfig.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter03-vscode\Operators\obj\Debug\net9.0\ref\Operators.dll

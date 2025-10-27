@@ -1,0 +1,65 @@
+#!meta
+
+{"kernelInfo":{"defaultKernelName":"csharp","items":[{"name":"csharp","languageName":"csharp"},{"name":"fsharp","languageName":"F#","aliases":["f#","fs"]},{"name":"html","languageName":"HTML"},{"name":"http","languageName":"HTTP"},{"name":"javascript","languageName":"JavaScript","aliases":["js"]},{"name":"mermaid","languageName":"Mermaid"},{"name":"pwsh","languageName":"PowerShell","aliases":["powershell"]},{"name":"value"}]}}
+
+#!csharp
+
+using static System.Console;
+
+int a = 3;
+int b = a++;
+WriteLine($"a is {a}, b is {b}");
+
+int c = 3;
+int d = ++c; // increment c before assigning it
+WriteLine($"c is {c}, d is {d}");
+
+#!csharp
+
+int e = 11;
+int f = 3;
+WriteLine($"e is {e}, f is {f}");
+WriteLine($"e + f = {e + f}");
+WriteLine($"e - f = {e - f}");
+WriteLine($"e * f = {e * f}");
+WriteLine($"e / f = {e / f}");
+WriteLine($"e % f = {e % f}");
+
+#!csharp
+
+double g = 11.0;
+WriteLine($"g is {g:N1}, f is {f}");
+WriteLine($"g / f = {g / f}");
+
+#!csharp
+
+using static System.Console;
+
+bool a = true;
+bool b = false;
+
+ WriteLine($"AND | a     | b    ");
+ WriteLine($"a   | {a & a,-5} | {a & b,-5} ");
+ WriteLine($"b   | {b & a,-5} | {b & b,-5} ");
+ WriteLine();
+ WriteLine($"OR  | a     | b    ");
+ WriteLine($"a   | {a | a,-5} | {a | b,-5} ");
+ WriteLine($"b   | {b | a,-5} | {b | b,-5} ");
+WriteLine();
+ WriteLine($"XOR | a     | b    ");
+ WriteLine($"a   | {a ^ a,-5} | {a ^ b,-5} ");
+ WriteLine($"b   | {b ^ a,-5} | {b ^ b,-5} ");
+
+#!csharp
+
+static bool DoStuff()
+ {
+  WriteLine("I am doing some stuff.");
+  return true;
+ }
+
+#!csharp
+
+ WriteLine();
+ WriteLine($"a && DoStuff() = {a && DoStuff()}");
+ WriteLine($"b && DoStuff() = {b && DoStuff()}");

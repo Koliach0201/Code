@@ -1,0 +1,15 @@
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\bin\Debug\net9.0\Arguments.exe
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\bin\Debug\net9.0\Arguments.deps.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\bin\Debug\net9.0\Arguments.runtimeconfig.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\bin\Debug\net9.0\Arguments.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\bin\Debug\net9.0\Arguments.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\Arguments.GeneratedMSBuildEditorConfig.editorconfig
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\Arguments.AssemblyInfoInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\Arguments.AssemblyInfo.cs
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\Arguments.csproj.CoreCompileInputs.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\Arguments.sourcelink.json
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\Arguments.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\refint\Arguments.dll
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\Arguments.pdb
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\Arguments.genruntimeconfig.cache
+D:\Programming_Projects\C#_.NET Core\Code\Chapter02-vscode\Arguments\obj\Debug\net9.0\ref\Arguments.dll
